@@ -1,0 +1,29 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+
+# Streamlit (Configurações locais e credenciais)
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Banco de Dados e Logs
+*.log
+*.sql
+*.sqlite
+.db
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# IDEs (VS Code, PyCharm, etc)
+.vscode/
+.idea/
+
+# Distribuição / Pacotes
+dist/
+build/
+*.egg-info/
